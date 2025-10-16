@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "price": 25,
+    "description": "A modern introduction to programming."
+  },
+  {
+    "id": 2,
+    "title": "You Don’t Know JS",
+    "author": "Kyle Simpson",
+    "price": 30,
+    "description": "A deep dive into JavaScript."
+  },
+  {
+    "id": 3,
+    "title": "JavaScript: The Good Parts",
+    "author": "Douglas Crockford",
+    "price": 20,
+    "description": "Best practices for JavaScript development."
+  }
+]
